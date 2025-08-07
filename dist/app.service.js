@@ -2,7 +2,7 @@ var _0x5656c9=_0x64a2;(function(_0x2ce62c,_0x2379b2){var _0x1c4cee=_0x64a2,_0x1d
   var _0x20fd48 = _0x5656c9;
   return {
     'author': _0x20fd48(/*index của 'VietVH18'*/),
-    'data': 'Hello\x20World',
+    'data': 'Book\x20Store\x20Backend',
     'project': _0x20fd48(/*index của 'React TS for Practices'*/)
   };
 }
